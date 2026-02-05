@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STAR RP — Официальный сайт</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Иконки -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#top">
+        <span class="brand__logo">★</span>
+        <span class="brand__name">STAR RP</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#news">Новости</a>
+        <a href="#download">Скачать</a>
+        <a href="#store">Магазин</a>
+        <a href="#forum">Форум</a>
+        <a href="#wiki">Вики</a>
+        <a href="#support">Поддержка</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <button class="btn btn--ghost" id="btnLogin">Вход</button>
+        <button class="btn btn--primary" id="btnRegister">Регистрация</button>
+        <button class="burger" id="burger" aria-label="menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__left">
+          <div class="pill">RP • Украина • Онлайн</div>
+          <h1>STAR RP</h1>
+          <p class="muted">
+            Присоединяйся к серверу, качай лаунчер и заходи в игру.
+            Магазин, форум и вики — всё в одном месте.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#download">⬇ Скачать игру</a>
+            <a class="btn btn--ghost" href="#how">▶ Как начать играть</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <div class="stat__num" id="online">—</div>
+              <div class="stat__label">Онлайн</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num" id="servers">1</div>
+              <div class="stat__label">Сервер</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">24/7</div>
+              <div class="stat__label">Поддержка</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__right">
+          <div class="card card--glow">
+            <div class="card__title">Быстрый вход в игру</div>
+            <div class="card__body">
+              <div class="row">
+                <span class="badge">IP</span>
+                <code id="ip">play.star-rp.ua:7777</code>
+                <button class="btn btn--mini" id="copyIp">Копировать</button>
+              </div>
+              <div class="divider"></div>
+              <div class="row">
+                <span class="badge">Discord</span>
+                <a class="link" href="#" id="discordLink">добавь свою ссылку</a>
+              </div>
+              <div class="divider"></div>
+              <div class="row">
+                <span class="badge">Лаунчер</span>
+                <a class="link" href="#" id="launcherLink">скачать</a>
+              </div>
+              <p class="hint">Ниже ты поставишь реальные ссылки на Discord и скачивание.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="news">
+      <div class="container">
+        <div class="section__head">
+          <h2>Новости</h2>
+          <p class="muted">Обновления проекта и анонсы.</p>
+        </div>
+
+        <div class="grid3">
+          <article class="card">
+            <div class="card__title">Обновление #1</div>
+            <div class="card__body muted">Добавлены новые работы, улучшен античит.</div>
+            <div class="card__footer">
+              <span class="tag">Сегодня</span>
+              <a class="link" href="#">Читать</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__title">Сезонный ивент</div>
+            <div class="card__body muted">Награды, квесты и бонусы за вход.</div>
+            <div class="card__footer">
+              <span class="tag">Скоро</span>
+              <a class="link" href="#">Подробнее</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__title">Набор в администрацию</div>
+            <div class="card__body muted">Открыт набор модераторов на форум и сервер.</div>
+            <div class="card__footer">
+              <span class="tag">Открыто</span>
+              <a class="link" href="#">Подать заявку</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="container">
+        <div class="section__head">
+          <h2>Скачать игру</h2>
+          <p class="muted">Выбери платформу и установи лаунчер.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <div class="card__title">Windows (Launcher)</div>
+            <div class="card__body muted">
+              Основной способ входа. Автообновления и быстрый старт.
+              <ul class="list">
+                <li>✔ Быстрая установка</li>
+                <li>✔ Проверка файлов</li>
+                <li>✔ Автообновления</li>
+              </ul>
+            </div>
+            <div class="card__footer">
+              <a class="btn btn--primary" href="#" id="winDownload">⬇ Скачать для Windows</a>
+              <a class="btn btn--ghost" href="#how">Инструкция</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__title">Файлы / Патчи</div>
+            <div class="card__body muted">
+              Зеркала скачивания и отдельные компоненты.
+              <ul class="list">
+                <li>• Зеркало #1</li>
+                <li>• Зеркало #2</li>
+                <li>• Патч / фикс</li>
+              </ul>
+            </div>
+            <div class="card__footer">
+              <a class="btn btn--ghost" href="#" id="mirror1">Открыть зеркало</a>
+              <a class="btn btn--ghost" href="#" id="mirror2">Открыть зеркало</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card card--wide" id="how">
+          <div class="card__title">Как начать играть</div>
+          <div class="card__body muted">
+            <ol class="list">
+              <li>Скачай лаунчер для Windows.</li>
+              <li>Установи и запусти, дождись обновления.</li>
+              <li>Нажми “Играть”, зайди на сервер STAR RP.</li>
+            </ol>
+            <p class="hint">
+              Важно: запускать .exe “прямо на сайте” нельзя — сайт может только **дать скачать** лаунчер/игру
+              или **встроить Web-игру** (если она в браузере).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="store">
+      <div class="container">
+        <div class="section__head">
+          <h2>Магазин</h2>
+          <p class="muted">Донат, VIP, монеты, наборы — позже подключим оплату.</p>
+        </div>
+
+        <div class="grid3">
+          <div class="card">
+            <div class="card__title">VIP Silver</div>
+            <div class="card__body muted">Бонус к зарплате, быстрые команды.</div>
+            <div class="card__footer">
+              <span class="price">₴ 199</span>
+              <button class="btn btn--primary">Купить</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__title">Coins Pack</div>
+            <div class="card__body muted">Валюта для магазина внутри игры.</div>
+            <div class="card__footer">
+              <span class="price">₴ 99</span>
+              <button class="btn btn--primary">Купить</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__title">Starter Pack</div>
+            <div class="card__body muted">Стартовый набор новичка.</div>
+            <div class="card__footer">
+              <span class="price">₴ 149</span>
+              <button class="btn btn--primary">Купить</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="hint">
+          Для настоящего магазина с оплатой проще всего подключить готовое:
+          LiqPay/WayForPay + сервер (backend). На старте можно сделать “покупку” как заявку/счёт в Discord.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="forum">
+      <div class="container">
+        <div class="section__head">
+          <h2>Форум</h2>
+          <p class="muted">Обсуждения, жалобы, заявки, предложения.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <div class="card__title">Разделы форума</div>
+            <div class="card__body muted">
+              <ul class="list">
+                <li>• Новости и обновления</li>
+                <li>• Жалобы</li>
+                <li>• Заявки (фракции/админка)</li>
+                <li>• Предложения</li>
+              </ul>
+            </div>
+            <div class="card__footer">
+              <a class="btn btn--primary" href="#" id="forumLink">Перейти на форум</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__title">Быстрые действия</div>
+            <div class="card__body muted">
+              <div class="actions">
+                <button class="btn btn--ghost">Создать тему</button>
+                <button class="btn btn--ghost">Подать жалобу</button>
+                <button class="btn btn--ghost">Заявка в фракцию</button>
+              </div>
+            </div>
+            <div class="card__footer">
+              <span class="tag">Скоро: реальная авторизация</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="hint">
+          Реальный форум лучше подключать готовый (например движок форума), а на сайте сделать кнопку “Форум”.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="wiki">
+      <div class="container">
+        <div class="section__head">
+          <h2>Вики</h2>
+          <p class="muted">Правила, гайды, работы, фракции, команды.</p>
+        </div>
+
+        <div class="grid3">
+          <div class="card">
+            <div class="card__title">Правила</div>
+            <div class="card__body muted">RP-термины, наказания, запреты.</div>
+            <div class="card__footer"><a class="link" href="#">Открыть</a></div>
+          </div>
+          <div class="card">
+            <div class="card__title">Фракции</div>
+            <div class="card__body muted">Полиция, медики, банды и т.д.</div>
+            <div class="card__footer"><a class="link" href="#">Открыть</a></div>
+          </div>
+          <div class="card">
+            <div class="card__title">Работы</div>
+            <div class="card__body muted">Где и как зарабатывать.</div>
+            <div class="card__footer"><a class="link" href="#">Открыть</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="container">
+        <div class="section__head">
+          <h2>Поддержка</h2>
+          <p class="muted">Если что-то не работает — поможем.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <div class="card__title">Контакты</div>
+            <div class="card__body muted">
+              Discord: <span class="mono" id="discordText">—</span><br />
+              Email: <span class="mono">support@star-rp.ua</span>
+            </div>
+            <div class="card__footer">
+              <a class="btn btn--primary" href="#" id="openDiscord">Открыть Discord</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__title">FAQ</div>
+            <div class="card__body muted">
+              <ul class="list">
+                <li>• Игра не запускается</li>
+                <li>• Ошибка обновления</li>
+                <li>• Забыл пароль</li>
+              </ul>
+            </div>
+            <div class="card__footer">
+              <a class="btn btn--ghost" href="#wiki">Открыть Вики</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="muted">© <span id="year"></span> STAR RP. Все права защищены.</div>
+        <div class="footer__links">
+          <a class="link" href="#top">Наверх</a>
+          <a class="link" href="#download">Скачать</a>
+          <a class="link" href="#forum">Форум</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Модалка вход/рег -->
+    <div class="modal" id="modal">
+      <div class="modal__box">
+        <div class="modal__head">
+          <div class="modal__title" id="modalTitle">Вход</div>
+          <button class="btn btn--mini" id="closeModal">✕</button>
+        </div>
+        <div class="modal__body">
+          <label class="field">
+            <span>Логин / Email</span>
+            <input type="text" placeholder="example@mail.com" />
+          </label>
+          <label class="field">
+            <span>Пароль</span>
+            <input type="password" placeholder="••••••••" />
+          </label>
+          <button class="btn btn--primary w100">Продолжить</button>
+          <p class="hint">Сейчас это макет. Реальная авторизация будет, когда добавим серверную часть.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
